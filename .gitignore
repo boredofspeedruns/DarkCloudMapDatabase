@@ -1,0 +1,12 @@
+.DS_Store
+maps
+maps/*.png
+archive_variations.py
+dumper.py
+find_base.py
+list_regions.py
+probe_ee_base.py
+render_minimap_v2.py
+render_minimap.py
+requirements.txt
+scan_sig.py
